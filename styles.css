@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Jua&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Rasa:ital,wght@0,300..700;1,300..700&display=swap');
+
+
+
+
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+*:not(dialog) {
+  margin: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {font-weight: bold;
+    interpolate-size: allow-keywords;
+  }
+}
+
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+}
+
+input, button, textarea, select {
+  font: inherit;
+}
+
+p, h1, h2, h3, h4, h5, h6 {
+  overflow-wrap: break-word;
+}
+
+p {
+  text-wrap: pretty;
+}
+h1, h2, h3, h4, h5, h6 {
+  text-wrap: balance;
+}
+
+#root, #__next {
+  isolation: isolate;
+}
+
+:root {
+  /* Couleurs */
+  --color-deep-charcoal: #263238;
+  --color-soft-blue: #75A3C8;
+  --color-purple-accent: #8B58CA;
+  --color-light-bg: #FAF9FF;
+  --color-pure-black: #1E1E1E;
+  --color-extra-light-blue: #DDEFFD;
+
+  /* Fonts */
+  --font-jua: 'Jua', sans-serif;
+  --font-outfit: 'Outfit', sans-serif;
+  --font-inter: 'Inter', sans-serif;
+  --font-rasa: 'Rasa', serif;
+}
+
+.container{ 
+  width: 100%;
+
+}
+
+.container header {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header .nav{
+ width: 100%;
+ height: 15%;
+ display: flex;
+ gap: 20px;
+ align-items: center;
+ justify-content: space-evenly;
+}
+
+header .nav .container-logo{
+  width: 300px;
+  height: 196px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.nav .menu ul {
+  display: flex;
+  gap: 45px;
+}
+
+.nav .menu ul li{
+  list-style: none;
+  color: var(--color-pure-black);
+  /* margin-right: 40px; */
+}
+
+.nav .menu ul li:first-child {
+  font-family: "Outfit", sans-serif;
+  font-size: 22px; 
+  font-weight: bold;
+  font-style: normal;
+}
+
+.nav .menu ul li:nth-child(3){
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.nav .menu ul li {
+ font-family: "Outfit", sans-serif;
+ font-size: 22px;
+ font-weight: 300;
+
+ 
+}
+
+header .nav .container-button{
+  display: flex;
+  gap: 20px;
+}
+
+header .nav .container-button div {
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50px;
+}
+header .nav .container-button div p {
+  font-family: "Outfit", sans-serif;
+  font-weight: 600;
+  font-size: 22px;
+  font-style: normal;
+  color: var(--color-soft-blue);
+}
+header .nav .container-button .button-active {
+  width: 163px;
+  background-color: #90CAF9;
+}
+
+header .nav .container-button .button-active p {
+  color: var(--color-light-bg)
+}
+
+
+header .hero-section{
+  
+}
+
+header .end-header{
+
+}
+
+
